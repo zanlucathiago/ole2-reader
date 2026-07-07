@@ -1,6 +1,6 @@
 {
   "name": "ole2-reader",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Zero-dependency OLE2 / Compound File Binary (CFB) reader for Node and the browser — list and read the streams inside legacy Microsoft files (.xls, .doc, .ppt, .msg).",
   "keywords": [
     "ole2",
